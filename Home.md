@@ -7,28 +7,21 @@ Welcome to my private 5G learning journal. Each page documents one concept I hav
 **Goal:** Learn private 5G from business and technical perspective — and build real tools for Norwaves Systems AS customers in energy, maritime, and manufacturing.
 
 ---
+## Concepts
 
-## Concept pages
-
-| # | Concept | Status |
-|---|---------|--------|
-| 1 | [What is a 5G SA Core?](What-is-a-5G-SA-Core) | ✅ Done |
-| 2 | What is Network Slicing? | ⬜ Coming |
-| 3 | What is an NPN (Non-Public Network)? | ⬜ Coming |
-| 4 | Norway NPN Spectrum — Nkom 3.8–4.2 GHz | ⬜ Coming |
-| 5 | Open5GS Lab Setup | ⬜ Coming |
-| 6 | Private 5G Use Cases — Norwegian Industry | ⬜ Coming |
-| 7 | 6G Roadmap and Norway 2030 | ⬜ Coming |
-
----
+- [What is a 5G SA Core?](What-is-a-5G-SA-Core)
+- [What is Network Slicing?](What-is-Network-Slicing)
+- [What is an NPN (Non-Public Network)?](What-is-an-NPN)
+- Norway NPN Spectrum — Nkom 3.8–4.2 GHz
+- Open5GS Lab Setup
+- Private 5G Use Cases — Norwegian Industry
+- 6G Roadmap and Norway 2030
 
 ## Lab projects
 
-| Project | Status |
-|---------|--------|
-| Open5GS private 5G core lab | ⬜ Coming |
-| Nkom spectrum monitor agent | ⬜ Coming |
-| Private 5G ROI calculator | ⬜ Coming |
+- Open5GS private 5G core lab
+- Nkom spectrum monitor agent
+- Private 5G ROI calculator
 
 ---
 
