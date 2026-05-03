@@ -9,9 +9,9 @@ Welcome to my private 5G learning journal. Each page documents one concept I hav
 ---
 ## Concepts
 
-- [What is a 5G SA Core?](What-is-a-5G-SA-Core)
-- [What is Network Slicing?](What-is-Network-Slicing)
-- [What is an NPN (Non-Public Network)?](What-is-an-NPN)
+- What is a 5G SA Core? - What-is-a-5G-SA-Core?
+- What is Network Slicing? - What-is-Network-Slicing?
+- What is an NPN - Non-Public Network?- What-is-an-NPN?
 - Norway NPN Spectrum — Nkom 3.8–4.2 GHz
 - Open5GS Lab Setup
 - Private 5G Use Cases — Norwegian Industry
