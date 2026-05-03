@@ -62,8 +62,8 @@ band** specifically for private NPNs in Norway:
 
 - Bandwidth up to 80 MHz
 - Licences up to 10 years
-- No upfront licence fee
-- Available to any Norwegian enterprise — not just telecom operators
+- Annual licence fee applies, minimal cost, making it one of the most accessible private spectrum regimes in Europe
+- Available to any Norwegian enterprise, not just telecom operators
 
 This is the spectrum Norwaves Systems customers use for their SNPN. 
 It is licensed, dedicated, and interference-free from public networks.
